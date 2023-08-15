@@ -1,8 +1,6 @@
-# Welcome to the CoursiQuity Wiki!
+# Frontend
 
-## Frontend
-
-## Backend
+# Backend
 Our backend for our application was implemented using Google Firebase, which is a tool created by Google that acts as a database as well as handles all of the functionality of our app (authentication, authorization of users, etc) as part of the system. The data of our users and 
 the courses are stored in the Firebase Realtime Database (RTDB), a NoSQL database. The main roots of our RTDB include the:
 - ```courses```, which is where the data for each course at URI is stored (this includes a course's description, the outcomes that that course fulfills as well as the title of the course). The courses are grouped by their program of study.
