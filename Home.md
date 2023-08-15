@@ -13,6 +13,7 @@ the courses are stored in the Firebase Realtime Database (RTDB), a NoSQL databas
     - Under the ```bitset_to_outcomes```, a bitset corresponds to the combination of outcomes that a student has fulfilled (or will have fulfilled).
 It was possible to store every combination of outcomes as bitsets since the constant of only 13 outcomes to fulfill was small enough to calculate every combination of outcomes.
 - ```search``` is used when a user wants to search for courses. Under each branch of the node, there is a ```min_courses``` property, which has the minimum amount of courses needed to fulfill all of your Gen Ed requirements as well as the outcomes of those minimum amount of courses stored as a summed bitset.
+- The final root is the ```users``` which is where the user's userID, their previous courses and courses that they expect to take (which the user picks in the app) are stored. As users select classes from their search, those are added to courses that they are expected to take and if they take all of those classes, then they will be on track to fulfill all of their Gen Ed outcomes by the time they graduate.
 
 The backend of our application acts as a giant lookup table with all of the possible combination of General Education Outcomes. This was possible because the constants are small enough where it was possible to compute every combination (this was an NP-Complete Problem).  
 
