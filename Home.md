@@ -3,6 +3,7 @@ Here you can find useful information on how to modify our application (both the 
 
 # Frontend
 The frontend of our app was created using Thunkable's Drag and Drop UI. One thing that we tried to make sure of is that the UI is simple enough for people who are not comfortable with using applications to be able to use our app, which is why we utilized large buttons with an easy-to-read, sans serif font that makes our app look visually pleasing on every device. We also used a light colored background with dark text and buttons to have a very high contrast, making it easy to read for people who are visually impaired.  
+Another aspect of our frontend that we focused on was the flow of our app. We wanted to minimize the amount of unnecessary clicks that a user may make (as that can confuse a user and decrease their experience) and to have our app flow between each screen. One way we went about this was showing the user the information about a class when they click on it before adding it to a list. The user is presented with the title, course code, description and the outcomes of a course when they click on it and on that screen, they can choose to add the course to the list or to exit without adding the course.
 
 # Backend
 Our backend for our application was implemented using Google Firebase, which is a tool created by Google that acts as a database as well as handles all of the functionality of our app (authentication, authorization of users, etc) as part of the system. The data of our users and 
